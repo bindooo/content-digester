@@ -1,0 +1,39 @@
+# ContentDigest Configuration
+
+gmail:
+  label: "ContentDigest"
+  send_to: "bindicsgeri@gmail.com"  # Your Gmail address (e.g., you@gmail.com)
+  credentials_file: "credentials.json"
+  token_file: "token.json"
+
+youtube:
+  channels:
+     - id: "UCRYY7IEbkHLH_ScJCu9eWDQ"
+       name: "How I AI"
+     - id: "UC6t1O76G0jYXOAoYCm153dA"
+       name: "Lenny's Podcast"
+     - id: "UCOeQvCDAioiHfcbYnyO99MQ"
+       name: "Product Talk"
+     - id: "UC_x7qBFYQcXUySUepxKtQiA"
+       name: "The Product Compass"
+     - id: "UCub3-8xH-nLcp-EeV2htn7w"
+       name: "SVPG"
+     - id: "UCsHBhXybRz2CCfpU0hWp7ow"
+       name: "Aakash Gupta"
+     - id: "UCPjNBjflYl0-HQtUvOx0Ibw"
+       name: "Greg Isenberg"
+  lookback_hours: 24
+
+anthropic:
+  model: "claude-sonnet-4-20250514"
+
+content:
+  output_dir: "content"
+  digest_dir: "digests"
+
+persona:
+  role: "AI-focused Product Manager and Entrepreneur"
+  interests:
+    - "AI tooling"
+    - "Product Management"
+    - "Newest technologies"
